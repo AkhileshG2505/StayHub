@@ -35,3 +35,10 @@ build/
 ### Secrets / OS files ###
 .env
 .DS_Store
+
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+node_modules/
